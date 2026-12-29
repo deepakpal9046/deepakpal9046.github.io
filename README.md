@@ -1,37 +1,27 @@
-## Welcome to GitHub Pages
+# Deepak Pal — Personal Portfolio
 
-You can use the [editor on GitHub](https://github.com/deepakpal9046/deepakpal.github.io/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+Responsive personal portfolio for Deepak Pal. Built with HTML, CSS and vanilla JavaScript.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## GitHub Pages
+- Repository: `deepakpal9046/deepakpal9046.github.io`
+- Publishing branch: `master`
+- Publishing folder: `/(root)`
+- Custom domain: `deepakpal.dev`
 
-### Markdown
+## DNS records for the domain registrar
+| Type | Host | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | deepakpal9046.github.io |
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+Keep any GitHub-provided domain-verification TXT record in DNS. In the repository's Settings → Pages, set the custom domain to `deepakpal.dev`, then enable Enforce HTTPS after certificate provisioning.
 
-```markdown
-Syntax highlighted code block
+## Search visibility
+- Canonical homepage metadata and social preview metadata are in `index.html`.
+- Person structured data links the site to LinkedIn, GitHub and HackerRank.
+- `robots.txt` points crawlers to `sitemap.xml`.
 
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/deepakpal9046/deepakpal.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+The PPD role has no detailed responsibilities in the supplied LinkedIn export, so none are invented. Search indexing and ranking are not guaranteed.
