@@ -25,3 +25,5 @@
 .engagement-strip li b{color:var(--cyan);font-size:9px;letter-spacing:1px}
 .consulting-disclaimer{font-size:10px;color:#71869d;margin:17px 0 0}
 @media(max-width:680px){.consulting-intro{display:block}.consulting-note{text-align:left;margin-top:9px}.consulting-grid{grid-template-columns:1fr}.consulting-card p{min-height:0}.engagement-strip{grid-template-columns:1fr;gap:22px}}
+
+.profile-photo{width:154px;height:154px;object-fit:cover;object-position:center 28%;border-radius:50%;border:3px solid rgba(101,224,208,.7);box-shadow:0 0 0 8px rgba(101,224,208,.08),0 12px 38px rgba(0,0,0,.28);margin-top:12px}
